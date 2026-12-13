@@ -1,8 +1,11 @@
 # Florilegium launch kit (working draft, not for publication until verified)
 
-## Positioning
-A collection of thought. Your conversations. Your ideas. Yours to keep.
-A personal, local-first AI conversation library. Not a chatbot or a subscription service.
+## Positioning (supersedes earlier ownership-first messaging)
+All your conversations. One library.
+Turn AI conversation exports into an indexed, searchable personal history, organized around the user rather than the originating platforms.
+Core product commitments: accessible exports, combined deduplicated histories, chronological zoom (year/month/conversation/message), functional categories (Recollections, Projects, Learning, Events), custom labels, albums, favourites, saved mention filters, import-time local indexing, Roboto reading choices, portable storage and compact consolidated backups. No generative AI or archive reprocessing at search time. One-time purchase per applicable platform, no subscription.
+Privacy and preservation support the central access proposition. Avoid judging which conversations are worth keeping or suggesting users never owned their data.
+Website is the first deliverable; remaining campaign drafts below are superseded where inconsistent and will be revised in subsequent marketing work.
 
 ## Store listing draft
 Name: Florilegium
